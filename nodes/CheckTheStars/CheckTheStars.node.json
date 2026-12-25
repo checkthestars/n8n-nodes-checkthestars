@@ -1,0 +1,18 @@
+{
+	"node": "n8n-nodes-checkthestars.checkTheStars",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/checkthestars/n8n-nodes-checkthestars#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/checkthestars/n8n-nodes-checkthestars#readme"
+			}
+		]
+	}
+}

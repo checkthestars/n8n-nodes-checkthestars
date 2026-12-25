@@ -1,0 +1,55 @@
+{
+	"name": "n8n-nodes-checkthestars",
+	"version": "1.0.0",
+	"description": "n8n nodes for CheckTheStars: get customer reviews instantly, reply to them and send review invitations.",
+	"license": "MIT",
+	"homepage": "https://www.checkthestars.com/developers",
+	"keywords": [
+		"n8n-community-node-package",
+		"checkthestars",
+		"reviews",
+		"customer reviews",
+		"review invitations"
+	],
+	"author": {
+		"name": "CheckTheStars",
+		"email": "info@checkthestars.com"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/checkthestars/n8n-nodes-checkthestars.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/CheckTheStarsApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/CheckTheStars/CheckTheStars.node.js",
+			"dist/nodes/CheckTheStars/CheckTheStarsTrigger.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "1.8.1",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}
