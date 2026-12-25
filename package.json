@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-checkthestars",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "n8n nodes for CheckTheStars: get customer reviews instantly, reply to them and send review invitations.",
 	"license": "MIT",
 	"homepage": "https://www.checkthestars.com/developers",
@@ -17,7 +17,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/checkthestars/n8n-nodes-checkthestars.git"
+		"url": "git+https://github.com/checkthestars/n8n-nodes-checkthestars.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -31,6 +31,9 @@
 	"files": [
 		"dist"
 	],
+	"publishConfig": {
+		"access": "public"
+	},
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
